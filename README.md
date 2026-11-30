@@ -24,6 +24,7 @@ Through my academic projects and professional experience, I've developed skills 
 
 ### 🤖 AI RoboMate — Campus Navigation & AI Assistant
 https://github.com/adithyaumesh380-commits/adithyaumesh380-commits-AI-Robo-Mate-
+
 **AI · Campus Application · Supabase**
 
 A team capstone project designed to help users find campus locations and access an AI assistant.
